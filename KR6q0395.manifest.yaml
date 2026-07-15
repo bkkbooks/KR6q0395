@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0395/v1
 canonical_location: https://kanripo.org/bkk/KR6q0395/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 無幻禪師語錄
   identifiers:
@@ -21,13 +21,13 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0395_000.yaml, hash: 'sha256:6fd0c54d965e045d81575a59d234c97f289d79a4ae6c5c0011ae2e20965c0aba'}
-  - {seq: 1, filename: KR6q0395_001.yaml, hash: 'sha256:fdbfe4fbf61241ab038b875827f7225c97920448c5909567e05ec738491e2937'}
-  - {seq: 2, filename: KR6q0395_002.yaml, hash: 'sha256:c0aebca107b8bcec983874d5fed73698a52f296a47da8c942f2a91c633063423'}
+  - {seq: 0, filename: KR6q0395_000.yaml, hash: 'sha256:0b60e61dae1858e93601223ca17888c7693d18a09128e2bb72df9f5f9ac90c06'}
+  - {seq: 1, filename: KR6q0395_001.yaml, hash: 'sha256:b8fb364b8604e296fb1a89e83019655d61afebd98cd5ff1b52731918a393a798'}
+  - {seq: 2, filename: KR6q0395_002.yaml, hash: 'sha256:44d503514342d709f3f3d62833bf4ded09804dc08cad9e777cd0b88afdc833fb'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0395_000.markers.yaml, hash: 'sha256:d959798f16f82836b49a48bf24918995140a65fe24f65a9b36ad5312316652af'}
-  - {seq: 1, role: markers, filename: assets/KR6q0395_001.markers.yaml, hash: 'sha256:957025fdde2ca423e237d5cff4d8260e13be44358200c4f17fe4557c7baa554a'}
-  - {seq: 2, role: markers, filename: assets/KR6q0395_002.markers.yaml, hash: 'sha256:f861595498bd3ec43cfa9e6c0762e3e5b9712f234969f3f03b097b09d4fa9179'}
+  - {seq: 0, role: markers, filename: assets/KR6q0395_000.markers.yaml, hash: 'sha256:ec60d7248ddd0795fd92ce68ef8d166d2a95d36408f106dc78e8b35d5e5c513f'}
+  - {seq: 1, role: markers, filename: assets/KR6q0395_001.markers.yaml, hash: 'sha256:50596c6e1f0bc5320e0c613e5ab707cb589702329029d2723354db1d7deced32'}
+  - {seq: 2, role: markers, filename: assets/KR6q0395_002.markers.yaml, hash: 'sha256:2bdeacb0233753e7326c41555d6729c5b15db92047e9da041e161ffc9f85b6a1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1519,4 +1519,7 @@ table_of_contents:
   label: 無幻禪師行狀
   type: mulu
   level: 1
-hash: sha256:36996a0745c027715c4dd32312cb315890f030b82614de4d626eb14eafc2d249
+hash: sha256:26a8dc50677c8bf0f87fbdf4deb1f82be80b0b6633af06cd37a24b52ea4fd96c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
