@@ -19,11 +19,11 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0395_000-J.yaml, hash: 'sha256:6fd0c54d965e045d81575a59d234c97f289d79a4ae6c5c0011ae2e20965c0aba'}
+  - {seq: 0, filename: KR6q0395_000-J.yaml, hash: 'sha256:c024cde2938a2cf01aa11f01c06c7daf4f1229c92bb8f77df1c8216b646f2d60'}
   - {seq: 1, filename: KR6q0395_001-J.yaml, hash: 'sha256:fdbfe4fbf61241ab038b875827f7225c97920448c5909567e05ec738491e2937'}
   - {seq: 2, filename: KR6q0395_002-J.yaml, hash: 'sha256:c0aebca107b8bcec983874d5fed73698a52f296a47da8c942f2a91c633063423'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0395_000-J.markers.yaml, hash: 'sha256:f6c122910d520178041045c7da3c435e9eca84099bead541e3281deb58d7246d'}
+  - {seq: 0, role: markers, filename: assets/KR6q0395_000-J.markers.yaml, hash: 'sha256:555fa443298ef5f7fec1fe18cbd01c56dbd7e453741e40b64a13eaa89008ffc5'}
   - {seq: 1, role: markers, filename: assets/KR6q0395_001-J.markers.yaml, hash: 'sha256:aa3e78735751a98d6b526a76742c09655093154709cfde57323903c7c1c407b0'}
   - {seq: 2, role: markers, filename: assets/KR6q0395_002-J.markers.yaml, hash: 'sha256:fadffb2f7bf60c3c88a900365700bb378c28d19d8ffab3bcc3e1bc7d9b039f5d'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0395_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 無幻禪師語錄序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0395_J_000-mulu-2
     span:
-    - front
+    - body
     - 286
     - 286
   label: 無幻禪師語錄序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0395_J_000-mulu-3
     span:
-    - front
+    - body
     - 506
     - 506
   label: 無幻禪師語錄序
@@ -1517,4 +1517,4 @@ table_of_contents:
   label: 無幻禪師行狀
   type: mulu
   level: 1
-hash: sha256:d2387cfb2cc2d2835a707bfc19f339d8b9a39556abdb294d6424a71af38000c4
+hash: sha256:f1d3e98ce94d150c545dd98bc249155f9c388121b15ea1f2b0ed8d1b9ab2a9ec

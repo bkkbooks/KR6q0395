@@ -21,11 +21,11 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0395_000.yaml, hash: 'sha256:0b60e61dae1858e93601223ca17888c7693d18a09128e2bb72df9f5f9ac90c06'}
+  - {seq: 0, filename: KR6q0395_000.yaml, hash: 'sha256:60e79d2b89a977ef5f3861118ed5c99e04ed94a8eda7b5e4359a721f5cb5c599'}
   - {seq: 1, filename: KR6q0395_001.yaml, hash: 'sha256:b8fb364b8604e296fb1a89e83019655d61afebd98cd5ff1b52731918a393a798'}
   - {seq: 2, filename: KR6q0395_002.yaml, hash: 'sha256:44d503514342d709f3f3d62833bf4ded09804dc08cad9e777cd0b88afdc833fb'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0395_000.markers.yaml, hash: 'sha256:ec60d7248ddd0795fd92ce68ef8d166d2a95d36408f106dc78e8b35d5e5c513f'}
+  - {seq: 0, role: markers, filename: assets/KR6q0395_000.markers.yaml, hash: 'sha256:8f1f6eaa4f7bee6684e609da403a5f6c9d1a86a81c9707d9c1a244dc23275db6'}
   - {seq: 1, role: markers, filename: assets/KR6q0395_001.markers.yaml, hash: 'sha256:50596c6e1f0bc5320e0c613e5ab707cb589702329029d2723354db1d7deced32'}
   - {seq: 2, role: markers, filename: assets/KR6q0395_002.markers.yaml, hash: 'sha256:2bdeacb0233753e7326c41555d6729c5b15db92047e9da041e161ffc9f85b6a1'}
 table_of_contents:
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0395_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 無幻禪師語錄序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0395_J_000-mulu-2
     span:
-    - front
+    - body
     - 286
     - 286
   label: 無幻禪師語錄序
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0395_J_000-mulu-3
     span:
-    - front
+    - body
     - 506
     - 506
   label: 無幻禪師語錄序
@@ -1519,7 +1519,7 @@ table_of_contents:
   label: 無幻禪師行狀
   type: mulu
   level: 1
-hash: sha256:26a8dc50677c8bf0f87fbdf4deb1f82be80b0b6633af06cd37a24b52ea4fd96c
+hash: sha256:968f06b88cced1065fc376d9ca57616e75b0d753076819e2da0b80ee1a0fcd50
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
